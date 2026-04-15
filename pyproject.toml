@@ -1,0 +1,17 @@
+[project]
+name = "zellij-fixer"
+version = "0.1.0"
+description = "Fixes that stupid bug in Zellij: https://github.com/zellij-org/zellij/issues/4338"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "kdl-py>=1.2.0",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+zellij-fixer = "zellij_fixer.main:app"
+
+[build-system]
+build-backend = "uv_build"
+requires = ["uv_build>=0.1.0"]
